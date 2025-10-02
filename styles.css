@@ -1,0 +1,16 @@
+h1 {
+	color: violet;
+	text-align: center;
+}
+
+h3 {
+	text-align: center;
+}
+
+body {
+	background-color: #FF377A;
+}
+
+div {
+	display: flex;
+	background-color: purple;
